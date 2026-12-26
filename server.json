@@ -1,0 +1,21 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.customonlineprinting/print-shop",
+  "title": "Custom Online Printing",
+  "description": "Business cards, flyers, menus and more at exact US prices with shipping. Order and pay by link.",
+  "version": "1.0.0",
+  "websiteUrl": "https://customonlineprinting.com/order-with-ai",
+  "icons": [
+    {
+      "src": "https://customonlineprinting.com/icons/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://customonlineprinting.com/mcp"
+    }
+  ]
+}
